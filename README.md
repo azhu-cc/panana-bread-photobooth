@@ -37,22 +37,3 @@ That's normal for small apps like this one, which don't have a paid certificate.
 
 They stay on your device. Nothing gets uploaded. Save your strip before you close the app, because it doesn't keep your photos.
 
-## If something goes wrong
-
-[Tell me here](../../issues). Say what you clicked and whether you're on Windows, Mac or a phone.
-
-<details>
-<summary>Open the app from the code instead</summary>
-
-You need [Node.js](https://nodejs.org) 22 or newer.
-
-1. At the top of this page, click **Code > Download ZIP**, then unzip it.
-2. On Windows, double-click `open-app.bat`. On a Mac, open a terminal in the folder and run `bash open-app.command`.
-
-The first start takes a few minutes.
-
-</details>
-
-Made by Panana. The fonts are open source, and their licenses are in `public/licenses.txt`.
-
-Want to change the code? See [DEVELOPING.md](DEVELOPING.md).

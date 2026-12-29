@@ -1,0 +1,16 @@
+# Private notes
+CLAUDE.md
+.claude/settings.local.json
+.env*
+.dev.vars*
+
+# Made by installing and building
+node_modules
+dist
+dist-claude
+.wrangler
+*.log
+
+# Computer leftovers
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+{
+  "name": "photobooth",
+  "compatibility_date": "2026-12-01",
+  // Once you have a domain on Cloudflare: write it in both spots below, then delete the // in front of "routes" and "base_path".
+  // "routes": [{ "pattern": "YOURDOMAIN/photobooth*", "zone_name": "YOURDOMAIN" }],
+  "assets": {
+    // "base_path": "/photobooth",
+    "directory": "./dist"
+  }
+}

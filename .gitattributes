@@ -1,0 +1,3 @@
+# Keep the openers working however they are downloaded
+open-app.bat -text
+open-app.command text eol=lf

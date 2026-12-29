@@ -1,0 +1,12 @@
+{
+  "name": "Panana Bread Photobooth",
+  "file": "Photobooth",
+  "id": "cc.azhu.photobooth",
+  "category": "public.app-category.photography",
+  "build": "npm run build",
+  "web": "dist",
+  "camera": true,
+  "width": 1240,
+  "height": 860,
+  "background": "#EBEBE9"
+}

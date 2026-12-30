@@ -1,5 +1,7 @@
 # Panana Bread Photobooth
 
+You can access this on the web here: https://photobooth.panana.workers.dev
+
 A free photobooth for your computer. Take 8 photos, keep your favorites, decorate the strip and print it.
 
 ![Two pink gingham photostrips of fruit, ready to save or print](docs/preview.png)
